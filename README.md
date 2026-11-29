@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-11-29
+
+- [BTC holds near $59,300 — fear stays extreme as the $60,000 line slips away again](./posts/2026-11-29/01-btc-update.md)
+
 ### 2026-11-28
 
 - [BTC slips back below $60,000 — the rebound gives back its gains](./posts/2026-11-28/01-btc-update.md)
