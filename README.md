@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-11-30
+
+- [BTC reclaims $60,000 — a small bounce, but ETF outflows are still the story](./posts/2026-11-30/01-btc-update.md)
+
 ### 2026-11-29
 
 - [BTC holds near $59,300 — fear stays extreme as the $60,000 line slips away again](./posts/2026-11-29/01-btc-update.md)
