@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-01
+
+- [BTC opens December flat near $60,300 — November closed down 23%, its worst month since 2018](./posts/2026-12-01/01-btc-update.md)
+
 ### 2026-11-30
 
 - [BTC reclaims $60,000 — a small bounce, but ETF outflows are still the story](./posts/2026-11-30/01-btc-update.md)
