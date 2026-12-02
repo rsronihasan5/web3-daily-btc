@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-02
+
+- [BTC slips back under $60,000 — holding the $59,000s after bouncing off $57,810](./posts/2026-12-02/01-btc-update.md)
+
 ### 2026-12-01
 
 - [BTC opens December flat near $60,300 — November closed down 23%, its worst month since 2018](./posts/2026-12-01/01-btc-update.md)
