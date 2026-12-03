@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-03
+
+- [BTC holds near $59,300 — ETF outflows still dragging, fear stuck at extreme](./posts/2026-12-03/01-btc-update.md)
+
 ### 2026-12-02
 
 - [BTC slips back under $60,000 — holding the $59,000s after bouncing off $57,810](./posts/2026-12-02/01-btc-update.md)
