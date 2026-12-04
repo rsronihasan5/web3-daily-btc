@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-04
+
+- [BTC crashes to ~$53,000 — down 10% in a day as quantum fears wipe $200B off crypto](./posts/2026-12-04/01-btc-update.md)
+
 ### 2026-12-03
 
 - [BTC holds near $59,300 — ETF outflows still dragging, fear stuck at extreme](./posts/2026-12-03/01-btc-update.md)
