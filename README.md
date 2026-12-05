@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-05
+
+- [BTC flash-crashes to ~$44,000 — down 16% in a day, lowest since early 2024](./posts/2026-12-05/01-btc-update.md)
+
 ### 2026-12-04
 
 - [BTC crashes to ~$53,000 — down 10% in a day as quantum fears wipe $200B off crypto](./posts/2026-12-04/01-btc-update.md)
