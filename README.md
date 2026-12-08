@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-08
+
+- [BTC steadies near $47,000 — flat on the day, still down 21% on the week](./posts/2026-12-08/01-btc-update.md)
+
 ### 2026-12-07
 
 - [BTC bounces to ~$47,000 — up 7–8% in a day as the quantum panic eases](./posts/2026-12-07/01-btc-update.md)
