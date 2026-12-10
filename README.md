@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-10
+
+- [BTC bounces to ~$49,000 — up ~5% in a day, reclaiming $50,000 after the Fed decision](./posts/2026-12-10/01-btc-update.md)
+
 ### 2026-12-09
 
 - [BTC holds ~$47,500 — flat into the Fed decision, still 21% down on the week](./posts/2026-12-09/01-btc-update.md)
