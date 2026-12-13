@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-13
+
+- [BTC reclaims $48,000 — second green day, up ~10% on the week, fear still at 7](./posts/2026-12-13/01-btc-update.md)
+
 ### 2026-12-12
 
 - [BTC steadies near $47,400 — a small green day, still deep in Extreme Fear](./posts/2026-12-12/01-btc-update.md)
