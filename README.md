@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-15
+
+- [BTC breaks below $46,000 to ~$45,200 — Monday's bounce is gone, longs flushed](./posts/2026-12-15/01-btc-update.md)
+
 ### 2026-12-14
 
 - [BTC slips back under $48,000 — Monday test fails early, Ledger flaw hangs over holders](./posts/2026-12-14/01-btc-update.md)
