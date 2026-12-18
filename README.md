@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-18
+
+- [BTC fades to ~$44,800 after spiking to ~$46,500 — BoE hold squeezed shorts, ETF outflows and BoJ still hang over it](./posts/2026-12-18/01-btc-update.md)
+
 ### 2026-12-17
 
 - [BTC reclaims ~$45,100 after the $42,500 flush — SEC DeFi clarity against $778M of ETF outflows](./posts/2026-12-17/01-btc-update.md)
