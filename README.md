@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-19
+
+- [BTC jumps to ~$46,900, highest since Dec 14 — BoJ hike absorbed, ETF flows still split](./posts/2026-12-19/01-btc-update.md)
+
 ### 2026-12-18
 
 - [BTC fades to ~$44,800 after spiking to ~$46,500 — BoE hold squeezed shorts, ETF outflows and BoJ still hang over it](./posts/2026-12-18/01-btc-update.md)
