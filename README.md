@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-20
+
+- [BTC cools to ~$46,400 after Saturday's squeeze — ETF outflow streak finally ends](./posts/2026-12-20/01-btc-update.md)
+
 ### 2026-12-19
 
 - [BTC jumps to ~$46,900, highest since Dec 14 — BoJ hike absorbed, ETF flows still split](./posts/2026-12-19/01-btc-update.md)
