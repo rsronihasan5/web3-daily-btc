@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-23
+
+- [BTC spikes toward $49,500 on Anthropic's post-quantum notes, cools to ~$47,100 — PCE lands tonight](./posts/2026-12-23/01-btc-update.md)
+
 ### 2026-12-22
 
 - [BTC rebounds to ~$45,800 after dipping below $44,500 — the $47,000 rejection still rules](./posts/2026-12-22/01-btc-update.md)
