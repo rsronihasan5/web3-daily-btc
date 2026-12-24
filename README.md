@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-24
+
+- [BTC holds ~$47,100 after hot PCE — core inflation 3.4%, January hike odds 85%, $10.6B expiry tomorrow](./posts/2026-12-24/01-btc-update.md)
+
 ### 2026-12-23
 
 - [BTC spikes toward $49,500 on Anthropic's post-quantum notes, cools to ~$47,100 — PCE lands tonight](./posts/2026-12-23/01-btc-update.md)
