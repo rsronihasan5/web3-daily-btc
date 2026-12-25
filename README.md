@@ -8,6 +8,10 @@ Part of the web3-daily series: [web3-daily](https://github.com/rsronihasan5/web3
 
 ## Posts
 
+### 2026-12-25
+
+- [BTC jumps to ~$49,400 on Christmas, up ~5% — trade-truce relief meets a $10.8B options expiry](./posts/2026-12-25/01-btc-update.md)
+
 ### 2026-12-24
 
 - [BTC holds ~$47,100 after hot PCE — core inflation 3.4%, January hike odds 85%, $10.6B expiry tomorrow](./posts/2026-12-24/01-btc-update.md)
